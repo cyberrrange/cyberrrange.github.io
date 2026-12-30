@@ -18,32 +18,32 @@ Here are some ideas to get you started:
 I am currently a PhD student. 
 My work spans speech generation, LLM post-training, and trustworthy AI.
 
-<!--Previously, I interned at **Alibaba Token Foundry** and **ByteDance Seed**.-->
-
+Previously, I interned at **Alibaba Token Foundry** and **ByteDance Seed**.
 
 I have **broad research interests** in artificial intelligence. I'm curious about how intelligence emerges through computation, learning, and interaction with the world.
 
 ## Selected Research
 
 **LoOPSD: On-Policy Self-Distillation with Looped Teachers**  
-*Can a language model **iteratively improve itself** without external teachers or privileged information?*  
+**Wei Fan**\*, Qingyue Yang\*, Chao-Hong Tan, Qian Chen, Wen Wang, Xiangang Li, Kejiang Chen, Weiming Zhang, Nenghai Yu  
 **ICLR 2027** · [Paper](https://arxiv.org/abs/2610.18162)  
-<!--**Wei Fan**\*, Qingyue Yang\*, Chao-Hong Tan, Qian Chen, Wen Wang, Xiangang Li, Kejiang Chen, Weiming Zhang, Nenghai Yu  -->
+*Can a language model **iteratively improve itself** without external teachers or privileged information?*  
+
 
 **BareWave: Waveform-Native Flow-Matching Text-to-Speech**  
-*Can we generate high-quality speech directly in waveform space without intermediate acoustic representations?*  
+**Wei Fan**, Chao-Hong Tan, Qian Chen, Wen Wang, Xiangang Li, Kejiang Chen, Weiming Zhang, Nenghai Yu  
 **AAAI 2027** · [Paper](https://arxiv.org/abs/2606.09048) · [Project Page](https://barewave.github.io/)  
-<!--**Wei Fan**, Chao-Hong Tan, Qian Chen, Wen Wang, Xiangang Li, Kejiang Chen, Weiming Zhang, Nenghai Yu  -->
+*Can we generate high-quality speech directly in waveform space without intermediate acoustic representations?*  
 
 **De-AntiFake: Rethinking the Protective Perturbations Against Voice Cloning Attacks**  
-*How robust are protective perturbations against voice cloning?*  
+**Wei Fan**, Kejiang Chen, Chang Liu, Weiming Zhang, Nenghai Yu  
 **ICML 2025** · [Paper](https://arxiv.org/abs/2507.02606) · [Code](https://github.com/cyberrrange/De-AntiFake) · [Project Page](https://de-antifake.github.io/)  
-<!--**Wei Fan**, Kejiang Chen, Chang Liu, Weiming Zhang, Nenghai Yu  -->
+*How robust are protective perturbations against voice cloning?*  
 
 **WavInWav: Time-domain Speech Hiding via Invertible Neural Network**  
-*Can we hide one speech signal inside another while preserving the fidelity of both?*  
+**Wei Fan**, Kejiang Chen, Xiangkun Wang, Weiming Zhang, Nenghai Yu  
 **IEEE TDSC 2026** · [Paper](https://arxiv.org/abs/2510.02915) · [Project Page](https://cyberrrange.github.io/project/wavinwav)  
-<!--**Wei Fan**, Kejiang Chen, Xiangkun Wang, Weiming Zhang, Nenghai Yu  -->
+*Can we hide one speech signal inside another while preserving the fidelity of both?*  
 
 
 ## Contact
